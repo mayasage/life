@@ -56,6 +56,12 @@ Wait for price fall.
 
 It has many good brands under its name (Louis Philippe, Van Heusen, Allen Solly, Peter England, Simon Carter, American Eagle, Reebok, Van Heusen Innerwear). But it's YOLOing on debt fuelled expansion of physical stores. They're not trying to reduce the cost, they're focusing on having as many stores as possible. The sales are good. But the debt is just too high. I fear the investors won't make money for a very long time, because they'll keep on expanding on and on. They pay small dividends, which is not really bad, but if you're taking on so much debt, then just how will the shareholder get anything? It will take a long time. Additionally, it's selling at 40x P/E at 80. That's 40 years of earning. The company is already big with some 8000cr+ of revenue. What kind of growth will justify that? I'd think about it at 20-25/share.
 
+## Avenue Supermarts Ltd
+
+Avoid.
+
+It D-Mart and it's profitable. The margins are low as expected from such a business. Probably losing in Tier 1, but winning in Tier 2 and Tier 3. Similar issue like Trent. The business is not bad and expanding. The management seem good. Didn't look to deep because the valuation is 75x. Can't personally justify buying anything at that. Will think about it when it's around 500. This has even higher sales than Trent at 75000cr because it's more generic. Same thinking though.
+
 ## Brahm Virat Industries Corporation Ltd
 
 Avoid.
