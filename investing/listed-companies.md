@@ -178,6 +178,12 @@ Wait for price fall.
 
 The business itself is good, but the management is wasting cash. They don't seem to have any idea about how to efficiently use it. The cash generated from the business is pretty low compared to how much it sells (6000cr sales to 250cr cash). It's weak for a business having some moat. The moat here is not a technically strong product, but partnership and being big I guess. Anyways, it's selling at 18x P/E. I wouldn't want to touch it anywhere above 10x. So that would be around 100-120.
 
+## Trent Ltd
+
+Avoid.
+
+The business seems good. The revenue is ridiculously high 22000cr. Comparing them with all the other companies till now like Finolex seems unfair. They understood that people need decent clothes and accessories at good prices and optimized for that. The management seems good too. The problem here is that it's selling at 92x P/E. It's selling at around 3500. But it will make sense at 500. That's a lot of value to fall.
+
 ## Virtual Galaxy Infotech Ltd
 
 Wait for turnaround.
