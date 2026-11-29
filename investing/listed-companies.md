@@ -98,6 +98,12 @@ Avoid.
 
 It's Nykaa and it's selling at 300x P/E. It has to fall hella lot to make any sense.
 
+## Jay Ambe Supermarkets Ltd
+
+Avoid.
+
+They have like 14% OPM. But I am not sure how they're going to compete with mega-sellers in the long-run. They're highly concentrated around Gujarat and their revenues are increasing, but I have doubts about about the competition. They work in Groceries only. This is a high-capex and low margins business with a lot of competition. I can't justify paying 15x PE at 95 to a company that is comparitively quite small.
+
 ## Kellton Tech Solutions Ltd
 
 Avoid.
