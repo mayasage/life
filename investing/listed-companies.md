@@ -200,6 +200,12 @@ Avoid.
 
 Similar business like `Krsnaa Diagnostics Ltd`, except this is much much smaller and family controlled. I'd avoid it.
 
+## Swiggy Ltd
+
+Avoid.
+
+180/share for a loss making low-margin business it not justified. Zomato's OPM is 2-3%. If Swiggy's OPM suddenly becomes 3x, it's at around 60x PE. The margins will only compress, never improve. It should be selling at like 30 maybe.
+
 ## Tanla Platforms Ltd
 
 Wait for price fall.
