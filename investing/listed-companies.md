@@ -128,6 +128,12 @@ Avoid.
 
 I don't see how it will become profitable in the long-run and how it will beat its competitors. Currently it's operating in a low margin business and is making loss. It raised shares for money, and if wants to expand, it will need to raise more money because it's not profitable yet. They're looking at advertising to make money over network effects, but that will take a long time and a lot of money. It's OPM is -8%. I've seen its competitors (I consider them because they're kind of trying to attract the same customers) like Trent making good OPM and expanding. I don't see much moat in Meesho. People are going on Meesho because they find cheaper products. If someone else offers cheaper product, they'll switch.
 
+## Oil & Natural Gas Corpn Ltd
+
+Avoid.
+
+It's a hard business to understand. It has good OPM. But the problem is that it's working in an unpredictable business. It explores oil reserves, extracts and produces them fundamentally. IOCL on the other hand is more predictable. It buys oil from various producers and refines them in its refineries.
+
 ## Page Industries Ltd
 
 Avoid.
