@@ -158,6 +158,12 @@ I couldn't find out exactly how they make their money. It's a little opaque. The
 
 I also don't know how I'm going to get money from this stock, because they neither pay dividends nor do they have any solid product.
 
+## Spencers Retail Ltd
+
+Wait for reversal.
+
+The management is doing the write thing. They're focusing on building a focus operation in limited stores and expanding consciously. They're working on improving the business economics. It's competitors are trying to expand throughout India, while it is trying to optimize in specific locations. The problem right now is that they have debt and are loss making. They can turn around, but not sure when.
+
 ## Spenta International Ltd
 
 Avoid.
