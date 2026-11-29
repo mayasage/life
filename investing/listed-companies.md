@@ -116,6 +116,12 @@ Avoid.
 
 Nothing is proven yet. It's expensive right now and selling at 33.2 P/E at 1144. More importantly, even after having a brand, it has limited pricing power. It has serious competition in a low moat business. Even after increasing advertising, the sales and profit didn't grow as expected. Now, they're looking at partnerships and vertical expansion. They're not looking elsewhere.
 
+## Meesho Ltd
+
+Avoid.
+
+I don't see how it will become profitable in the long-run and how it will beat its competitors. Currently it's operating in a low margin business and is making loss. It raised shares for money, and if wants to expand, it will need to raise more money because it's not profitable yet. They're looking at advertising to make money over network effects, but that will take a long time and a lot of money. It's OPM is -8%. I've seen its competitors (I consider them because they're kind of trying to attract the same customers) like Trent making good OPM and expanding. I don't see much moat in Meesho. People are going on Meesho because they find cheaper products. If someone else offers cheaper product, they'll switch.
+
 ## Page Industries Ltd
 
 Avoid.
