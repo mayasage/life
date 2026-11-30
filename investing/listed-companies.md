@@ -140,6 +140,12 @@ Avoid.
 
 I don't see how it will become profitable in the long-run and how it will beat its competitors. Currently it's operating in a low margin business and is making loss. It raised shares for money, and if wants to expand, it will need to raise more money because it's not profitable yet. They're looking at advertising to make money over network effects, but that will take a long time and a lot of money. It's OPM is -8%. I've seen its competitors (I consider them because they're kind of trying to attract the same customers) like Trent making good OPM and expanding. I don't see much moat in Meesho. People are going on Meesho because they find cheaper products. If someone else offers cheaper product, they'll switch.
 
+## National Aluminium Company Ltd
+
+Wait for price fall.
+
+The business is not bad. They have coal mines and use them to produce aluminium stuff primarily. They're now going to use renewable energy partly too. The management seen sensible and intelligent. They have a lot of potential, but whether that will amount to anything is still to be seen. At 313 with PE of 8, it's expensive. It's attractive at around 200. China produces 60% of worlds aluminium and they're expanding out of China now. They have a lot bigger infrastructure for this than NALCO. The margins depends on the aluminium commodity price. I would like NALCO to move into aluminium finished products or contract development or something. Then its margins will improve. But all that takes time, and till then I hope the price falls to around 200.
+
 ## Oil & Natural Gas Corpn Ltd
 
 Avoid.
