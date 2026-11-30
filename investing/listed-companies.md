@@ -142,9 +142,11 @@ I don't see how it will become profitable in the long-run and how it will beat i
 
 ## National Aluminium Company Ltd
 
-Wait for price fall.
+Avoid.
 
 The business is not bad. They have coal mines and use them to produce aluminium stuff primarily. They're now going to use renewable energy partly too. The management seen sensible and intelligent. They have a lot of potential, but whether that will amount to anything is still to be seen. At 313 with PE of 8, it's expensive. It's attractive at around 200. China produces 60% of worlds aluminium and they're expanding out of China now. They have a lot bigger infrastructure for this than NALCO. The margins depends on the aluminium commodity price. I would like NALCO to move into aluminium finished products or contract development or something. Then its margins will improve. But all that takes time, and till then I hope the price falls to around 200.
+
+Update: Avoid. You never know about these commodity producers. NALCO produces aluminium at a low price, but if the price falls due to over-supply then even 200 is expensive. You just never know in these businesses. It can go down a lot. The business itself is clean, the management is sensible, but the problem is the pricing power. Unless you're getting it really cheap in some market crash, avoid.
 
 ## Oil & Natural Gas Corpn Ltd
 
