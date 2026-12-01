@@ -74,6 +74,12 @@ Avoid.
 
 Same problem as Filatex Fashions Ltd. Unlike them, the management here is looking elsewhere. However, nothing is proven yet. It's trying to move from manufacturer to Lifestyle. And there is news of some hardwood manufacturer from US partnership. The problem is that both these businesses have intense competition in India. The odds are against them.
 
+## Carysil Ltd
+
+Wait for price fall.
+
+It has international product differentiation. It's major business comes from exporting. It's expanding both internationally and in home. It's major seller product are quartz sinks with international competitors. Still it have impressive OPM of around 19%. However you can't just buy a business at any rate. It's currently selling at 889 @ 23.3 PE. It has to come down to at least 600 first.
+
 ## CESC Ltd
 
 Wait for price fall.
