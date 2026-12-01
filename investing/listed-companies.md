@@ -104,6 +104,12 @@ Avoid.
 
 It's Nykaa and it's selling at 300x P/E. It has to fall hella lot to make any sense.
 
+## Indiabulls
+
+Avoid.
+
+It's basically a holding company. I don't want to put money in a holding company.
+
 ## Indiamart Intermesh
 
 Avoid.
