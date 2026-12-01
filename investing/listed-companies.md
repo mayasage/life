@@ -104,6 +104,12 @@ Avoid.
 
 It's Nykaa and it's selling at 300x P/E. It has to fall hella lot to make any sense.
 
+## Indiamart Intermesh
+
+Avoid.
+
+They had such a long time to do something but amounted to nothing. Very disappointing. I don't know if they'll be able to pull anything now when the competition is easy to build. Most of their registered customers are probably dead businesses. Only around 270000 pays. And those going around them are probably the only ones to care about. SUCH a long time and this is where they are.
+
 ## Jay Ambe Supermarkets Ltd
 
 Avoid.
