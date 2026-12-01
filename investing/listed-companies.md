@@ -186,6 +186,12 @@ Their core business was declining, so they switched to producing ethanol. Govern
 But this business is saturated and low moat. Alcohol producers are also making ethanol. None of these producers have any pricing power. P/E of 5x and price of 76/share is high for this.
 The biggest problem is fixed prices by government and a risk of overproduction of ethanol by many companies. Government is their only buyer. The oil companies who use blend ethanol into other things. It is a very small player in ethanol production. Math rounding error level small. No moat and no pricing power.
 
+## Poojawestern Metaliks
+
+Avoid.
+
+Don't see any differentiation right now that makes it investible in the long-run.
+
 ## Power Grid Corporation of India Ltd
 
 Needs a lot of price fall.
