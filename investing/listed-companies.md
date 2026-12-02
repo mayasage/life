@@ -210,6 +210,12 @@ Their core business was declining, so they switched to producing ethanol. Govern
 But this business is saturated and low moat. Alcohol producers are also making ethanol. None of these producers have any pricing power. P/E of 5x and price of 76/share is high for this.
 The biggest problem is fixed prices by government and a risk of overproduction of ethanol by many companies. Government is their only buyer. The oil companies who use blend ethanol into other things. It is a very small player in ethanol production. Math rounding error level small. No moat and no pricing power.
 
+## Patel Retail Ltd
+
+Wait for price fall.
+
+Despite the name, it's most revenue comes from non-retail. It's selling at 237 @ 19 PE. It needs to fall around 140 first. It's management sound intelligent. But can't pay that much when moat is unproven.
+
 ## Poojawestern Metaliks
 
 Avoid.
