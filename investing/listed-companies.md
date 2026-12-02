@@ -300,6 +300,12 @@ Avoid.
 
 The business seems good. The revenue is ridiculously high 22000cr. Comparing them with all the other companies till now like Finolex seems unfair. They understood that people need decent clothes and accessories at good prices and optimized for that. The management seems good too. The problem here is that it's selling at 92x P/E. It's selling at around 3500. But it will make sense at 500. That's a lot of value to fall.
 
+## VIP Industries
+
+Avoid.
+
+Bag sellers. Based on last profit 2 years ago their PE is 64. Don't believe they can turn around.
+
 ## Virtual Galaxy Infotech Ltd
 
 Wait for turnaround.
