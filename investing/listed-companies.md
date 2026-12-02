@@ -254,6 +254,12 @@ This stock has been decreasing all it's life. It's majority controlled by Proxim
 
 Right now I think it will keep on falling at least till December mid-week. After that in Jan 27, they'll report something. If that's good maybe the stock will improve, otherwise not. So it's better to sit tight right now. The volumes are low, so it's better to not catch a falling knife. I do believe this stock will do good in 3-5 years, but the point is, why enter right now, when you can wait for it to fall some more. No one's really looking here. Analysts are not drawing any attention either because the stock is only 25% liquid which doesn't make sense for them.  
 
+## Shankara Buildpro
+
+Avoid.
+
+It's a marketplace with thin margins and it's not that hard to replace. The management itself is thinking of creating its own brand, but that brand won't have the expertise of existing brands.
+
 ## Shoppers Stop Ltd
 
 Avoid.
