@@ -122,6 +122,12 @@ Avoid.
 
 They had such a long time to do something but amounted to nothing. Very disappointing. I don't know if they'll be able to pull anything now when the competition is easy to build. Most of their registered customers are probably dead businesses. Only around 270000 pays. And those going around them are probably the only ones to care about. SUCH a long time and this is where they are.
 
+## Jaro Institute of Technology Management and Research
+
+Avoid.
+
+It seems like the promoters had some sort of relationship with some Universities. There business is not ethically that good either. They basically rope in people into universities.
+
 ## Jay Ambe Supermarkets Ltd
 
 Avoid.
