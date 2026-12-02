@@ -68,6 +68,12 @@ Avoid.
 
 It D-Mart and it's profitable. The margins are low as expected from such a business. Probably losing in Tier 1, but winning in Tier 2 and Tier 3. Similar issue like Trent. The business is not bad and expanding. The management seem good. Didn't look to deep because the valuation is 75x. Can't personally justify buying anything at that. Will think about it when it's around 500. This has even higher sales than Trent at 75000cr because it's more generic. Same thinking though.
 
+## Bajaj Electricals
+
+Wait for price fall.
+
+The consumer business demerged from the power line business. This one is the consumer one with thin margins right now. Made a loss last year. I think they can pull something off since they've had this many years of experience. They're looking to move into better products and with better margins and cost reduction on existing products. But the stock is very expensive right now. Based on the previous year profit it's around 24x. It needs to be around 12x right now to even begin thinking about it. So, around 140. Currently it's at 280.
+
 ## Brahm Virat Industries Corporation Ltd
 
 Avoid.
