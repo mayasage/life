@@ -306,6 +306,12 @@ Avoid.
 
 The business seems good. The revenue is ridiculously high 22000cr. Comparing them with all the other companies till now like Finolex seems unfair. They understood that people need decent clothes and accessories at good prices and optimized for that. The management seems good too. The problem here is that it's selling at 92x P/E. It's selling at around 3500. But it will make sense at 500. That's a lot of value to fall.
 
+## Veranda Learning Solutions
+
+Avoid.
+
+No moat found.
+
 ## VIP Industries
 
 Avoid.
