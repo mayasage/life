@@ -178,6 +178,12 @@ The business is not bad. They have coal mines and use them to produce aluminium 
 
 Update: Avoid. You never know about these commodity producers. NALCO produces aluminium at a low price, but if the price falls due to over-supply then even 200 is expensive. You just never know in these businesses. It can go down a lot. The business itself is clean, the management is sensible, but the problem is the pricing power. Unless you're getting it really cheap in some market crash, avoid.
 
+## Navneet Education Ltd
+
+Avoid.
+
+It's in stationary and book publishing, which are not compounders and are in structural decline.
+
 ## Oil & Natural Gas Corpn Ltd
 
 Avoid.
