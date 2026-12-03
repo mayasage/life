@@ -214,6 +214,12 @@ Avoid.
 
 It's a hard business to understand. It has good OPM. But the problem is that it's working in an unpredictable business. It explores oil reserves, extracts and produces them fundamentally. IOCL on the other hand is more predictable. It buys oil from various producers and refines them in its refineries.
 
+## Onida Electronics
+
+Avoid.
+
+I do not believe in their turnaround story. This is business where manufacturing capacity and complete control over the production matters. Onida is competing with giants here, it's just too far behind. The management is trying to expand, but it's still competing with the same companies that can produce better products for lesser costs and better margins.
+
 ## Page Industries Ltd
 
 Avoid.
