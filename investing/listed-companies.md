@@ -104,6 +104,12 @@ Avoid.
 
 It's competing with Bajaj Electricals and others. The profit is flat for 4 years, and then there was a loss in the 5th due to some acquisition loss. Management doesn't look nice.
 
+## Emmvee Photovoltaic Power
+
+Avoid.
+
+I am not sure about the long-term potential of this company. There are some very big players in this business and if they somehow enter India with joint-ventures, then these people will be killed.
+
 ## Eternal Ltd
 
 Avoid.
