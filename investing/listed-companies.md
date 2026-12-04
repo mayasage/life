@@ -342,6 +342,12 @@ Wait for price fall.
 
 The business itself is good, but the management is wasting cash. They don't seem to have any idea about how to efficiently use it. The cash generated from the business is pretty low compared to how much it sells (6000cr sales to 250cr cash). It's weak for a business having some moat. The moat here is not a technically strong product, but partnership and being big I guess. Anyways, it's selling at 18x P/E. I wouldn't want to touch it anywhere above 10x. So that would be around 100-120.
 
+## Transport Corporation Of India
+
+Need price drop.
+
+Revenue growth is low. The stock has fallen in 1 year, 3 years and little returns in 5 years. They are going to do capex now, but that is money out first, revenue in later. And it may fail too or generate low returns. It's still very expensive compared to its revenue and OPM. First it should drop around 500.
+
 ## Trent Ltd
 
 Avoid.
