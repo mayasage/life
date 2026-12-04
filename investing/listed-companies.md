@@ -80,6 +80,12 @@ Wait for price fall.
 
 The consumer business demerged from the power line business. This one is the consumer one with thin margins right now. Made a loss last year. I think they can pull something off since they've had this many years of experience. They're looking to move into better products and with better margins and cost reduction on existing products. But the stock is very expensive right now. Based on the previous year profit it's around 24x. It needs to be around 12x right now to even begin thinking about it. So, around 140. Currently it's at 280.
 
+## Balmer Lawrie & Company
+
+Wait for price fall.
+
+I believe in the long-term earning power of this company. It's very old and runs diversified businesses. The management seems sensible. But it feels expensive right now at 167.25 at 9.66x PE. The problem is the market doesn't assign much value to PSU (this is heavily government owned), and the volumes are very low on this. In 3 years it gave loss. Those shareholders must be pissed. No big guys invest here to push to prices up. It's worth waiting for at around 130, then we'll see.
+
 ## Brahm Virat Industries Corporation Ltd
 
 Avoid.
