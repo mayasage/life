@@ -377,3 +377,9 @@ It has been continuously falling down since 5 years. Based on the bear case with
 Avoid.
 
 Can't justify 50x multiple. Business is fine. Re-look around 40.
+
+## Wanbury
+
+Wait for price fall.
+
+They've loaded up a lot of debt. The revenue growth is not that high. Most of their business (88%) is about producing generic medicines. There are many companies that do that. Now if they expand, they'll need even more debt. The core business revenue and cash aren't increasing much compared to debt, and I don't know if they're going to increase much either. It's showing PE of 11.6 @ 186. But the stock went down 22% in 1 year. The PE should be around 5 or something since debt is eating up all the free cash. I'd think about it at around 130.
