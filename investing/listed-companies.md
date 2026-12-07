@@ -220,6 +220,12 @@ Avoid.
 
 It's in stationary and book publishing, which are not compounders and are in structural decline.
 
+## NTPC
+
+Wait for price fall.
+
+Need to be around 200 before consideration. Limited returns, unlimited capex.
+
 ## Oil & Natural Gas Corpn Ltd
 
 Avoid.
