@@ -348,6 +348,12 @@ They have a good business, but they don't have a strong moat. What they have don
 
 The only reason I am going to buy this is because I hope for it to increase and that should be around half the price. It's selling at 670 last time I checked, so that's 335.
 
+## The Great Eastern Shipping Company
+
+Wait for price fall.
+
+I am not getting long-term confidence on this business. The business is kind of generic. It's shipping things from one place to another, and the companies have to keep buying new ships. There is a lot of competition. Maybe rethink around 1000 since the revenue growth is pretty low too.
+
 ## Time Technoplast Ltd
 
 Wait for price fall.
