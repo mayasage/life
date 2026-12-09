@@ -302,6 +302,12 @@ Avoid.
 
 It's a marketplace with thin margins and it's not that hard to replace. The management itself is thinking of creating its own brand, but that brand won't have the expertise of existing brands.
 
+## Shipping Corporation of India
+
+Wait for price fall.
+
+Govt. company to handle national security containers. They'll run this in loss if needed. Same problems as "The Great Eastern Shipping Company". Can't tell if it can beat competition. Govt. owns 62% of it and that's gonna restrict capital allocation too, unlike the other company. There are many private players in this business, the revenue growth is not that much and you can't really tell if the revenue are even going to sustain, forget growth. It's so generic. Rethink at around 150.
+
 ## Shoppers Stop Ltd
 
 Avoid.
