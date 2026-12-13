@@ -270,6 +270,12 @@ Avoid.
 
 Don't see any differentiation right now that makes it investible in the long-run.
 
+## Power Finance Corporation
+
+Wait for price fall.
+
+Need to be around 200. They are loan-givers, and are getting competition from banks. They have some relationship and govt. advantage, but I can't tell if they're going to get killed or not. Definitely don't seem high growth. Just not getting confidence at this level. They are also getting merged with the competitor and will have some 40% share of power lending. You are completely dependent on management doing something good. 
+
 ## Power Grid Corporation of India Ltd
 
 Needs a lot of price fall.
