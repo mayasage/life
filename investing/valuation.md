@@ -480,10 +480,10 @@ They've loaded up a lot of debt. The revenue growth is not that high. Most of th
 
 ### Starch makers
 
-Gujarat Ambuja Exports Limited
-Sanstar Limited
-Sukhjit Starch & Chemicals Limited
-Regaal Resources Limited
-Gulshan Polyols Limited
+- Gujarat Ambuja Exports Limited
+- Sanstar Limited
+- Sukhjit Starch & Chemicals Limited
+- Regaal Resources Limited
+- Gulshan Polyols Limited
 
 The PAT of all these companies have remained flat through 5 years.
