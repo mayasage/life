@@ -350,4 +350,140 @@ It's that same Raymond you've heard about since childhood. It sells expensive cr
 
 Avoid.
 
-Wait for it to fall to 1. It needs multi-year recovery. It has a 51% stake in the delhi electricity distribution thing (BSES Delhi) and own Mumbai metro. Mumbai metro is a loss-making thing. It makes a lot of loss. In the long-run it may make money, but you still have to question just how much. This company's liabilities is very high. The actual debt is not that high, but it keeps on making huge losses on its businesses (especially Mumbai Metro), and it says they have to recover some 35000cr from govt for electricity. I don't think this recovery will ever go through. Th
+Wait for it to fall to 1. It needs multi-year recovery. It has a 51% stake in the delhi electricity distribution thing (BSES Delhi) and own Mumbai metro. Mumbai metro is a loss-making thing. It makes a lot of loss. In the long-run it may make money, but you still have to question just how much. This company's liabilities is very high. The actual debt is not that high, but it keeps on making huge losses on its businesses (especially Mumbai Metro), and it says they have to recover some 35000cr from govt for electricity. I don't think this recovery will ever go through. The management is also talking about multi-year recovery and that means at some point of time, the stock may crash. You look at it at that time. It's P/E is only 1 right now, but it still feels expensive because the GPM is very low, they have a lot of money they couldn't and will never recover. They have some litigation problems. It's just not clean. And they don't pay any dividends in exchange for the risks either. Unless something changes dramatically, it will take a long time to recover.
+
+### Route Mobile Ltd
+
+Wait for turnaround.
+
+This stock has been decreasing all it's life. It's majority controlled by Proximus Group which holds international infrastructure. This is in the same business as Tanla, but also competes internationally. It's selling at a P/E of around 7.4 and it keeps on decreasing. It's Revenue, GPM, EBITDA and Net Profit, all are less than Tanla's but the Proximus Group holding and international presence puts this in a better position than Tanla. AI gave me 411 as the bearest scenario and it's currently at 417. I am thinking of keeping a watch on this. The company overall is not bad, and has the potential to build some moat. It's potential is better than Tanla's which is selling at 660. So I am waiting at some point the stock would turn around and rally, and then I can buy. 30% margin of safety would put this in 290-300 range, which is not too far considering it's still heavily bearish. The company is not bad, but I don't know just where to catch this thing. I can't tell how low it will go. It has hella considerable upside, but it can still go down and never recover based on the history of this stock. It is better to play safe and accept less returns than to burn the money.
+
+Right now I think it will keep on falling at least till December mid-week. After that in Jan 27, they'll report something. If that's good maybe the stock will improve, otherwise not. So it's better to sit tight right now. The volumes are low, so it's better to not catch a falling knife. I do believe this stock will do good in 3-5 years, but the point is, why enter right now, when you can wait for it to fall some more. No one's really looking here. Analysts are not drawing any attention either because the stock is only 25% liquid which doesn't make sense for them.  
+
+### Shankara Buildpro
+
+Avoid.
+
+It's a marketplace with thin margins and it's not that hard to replace. The management itself is thinking of creating its own brand, but that brand won't have the expertise of existing brands.
+
+### Shipping Corporation of India
+
+Wait for price fall.
+
+Govt. company to handle national security containers. They'll run this in loss if needed. Same problems as "The Great Eastern Shipping Company". Can't tell if it can beat competition. Govt. owns 62% of it and that's gonna restrict capital allocation too, unlike the other company. There are many private players in this business, the revenue growth is not that much and you can't really tell if the revenue are even going to sustain, forget growth. It's so generic. Rethink at around 150.
+
+### Shoppers Stop Ltd
+
+Avoid.
+
+Huge borrowings, EPS is negative. Share price is too high.
+
+### Shri Techtex Ltd
+
+Avoid.
+
+I couldn't find out exactly how they make their money. It's a little opaque. They had manufacturing plant to produce some technical textile material with low moat, but recently they've purchased good to resell directly or indirectly with some processing. Their foreign exports fell down around 70% dramatically, but somehow their overall revenue improved because domestic sales went up. They have a lot of reserves, no R&D department, and I don't know if they know what to do with their money and where to go in.
+
+I also don't know how I'm going to get money from this stock, because they neither pay dividends nor do they have any solid product.
+
+### Spencers Retail Ltd
+
+Wait for reversal.
+
+The management is doing the write thing. They're focusing on building a focus operation in limited stores and expanding consciously. They're working on improving the business economics. It's competitors are trying to expand throughout India, while it is trying to optimize in specific locations. The problem right now is that they have debt and are loss making. They can turn around, but not sure when.
+
+### Spenta International Ltd
+
+Avoid.
+
+In the same textile manufacture business but in a worse position than Filatex and Brahm. The GPM is going negative. Inventory and Debtor Days are high. Due to WC issues, the company have taken short-term borrowings. The company is not really in a position to look elsewhere.
+
+### Star Imaging and Path Lab Ltd
+
+Avoid.
+
+Similar business like `Krsnaa Diagnostics Ltd`, except this is much much smaller and family controlled. I'd avoid it.
+
+### Swiggy Ltd
+
+Avoid.
+
+180/share for a loss making low-margin business it not justified. Zomato's OPM is 2-3%. If Swiggy's OPM suddenly becomes 3x, it's at around 60x PE. The margins will only compress, never improve. It should be selling at like 30 maybe.
+
+### Tanla Platforms Ltd
+
+Wait for price fall.
+
+They have a good business, but they don't have a strong moat. What they have done is build software products on top of telecoms like Airtel and Reliance to do "communications". So if banks want to send millions of messages, they contact Tanla, and Tanla does it for some fee. Just by reading it, you get that this is a low margin business, and it's something with low moat too. There are like 10 competitors here including Airtel itself. Now, you'd expect the management to start building some moat and expanding to nearby countries, but that is not what they're doing. They acquired some business named "ValueFirst" from Twilio for a lot of money. The decision just doesn't sound good as is. Why would they acquire another company instead of trying to expand on their own. I am unhappy with the management decisions. Apart from this they are trying to build random products like a cybersecurity product "Wisely.ai: positioned as an enterprise/carrier security product, intended to detect phishing, fraudulent links and malicious communications across messaging networks" and some ad sales dashboard "Ads2Chat: on the top of what meta provides, this attempts to provide additional tracking across advertising clicks, WhatsApp conversations and subsequent customer actions". The management has lost it. Maybe they got lucky with the communications. 
+
+The only reason I am going to buy this is because I hope for it to increase and that should be around half the price. It's selling at 670 last time I checked, so that's 335.
+
+### The Great Eastern Shipping Company
+
+Wait for price fall.
+
+I am not getting long-term confidence on this business. The business is kind of generic. It's shipping things from one place to another, and the companies have to keep buying new ships. There is a lot of competition. Maybe rethink around 1000 since the revenue growth is pretty low too.
+
+### Time Technoplast Ltd
+
+Wait for price fall.
+
+The business itself is good, but the management is wasting cash. They don't seem to have any idea about how to efficiently use it. The cash generated from the business is pretty low compared to how much it sells (6000cr sales to 250cr cash). It's weak for a business having some moat. The moat here is not a technically strong product, but partnership and being big I guess. Anyways, it's selling at 18x P/E. I wouldn't want to touch it anywhere above 10x. So that would be around 100-120.
+
+### Transport Corporation Of India
+
+Need price drop.
+
+Revenue growth is low. The stock has fallen in 1 year, 3 years and little returns in 5 years. They are going to do capex now, but that is money out first, revenue in later. And it may fail too or generate low returns. It's still very expensive compared to its revenue and OPM. First it should drop around 500.
+
+### Trent Ltd
+
+Avoid.
+
+The business seems good. The revenue is ridiculously high 22000cr. Comparing them with all the other companies till now like Finolex seems unfair. They understood that people need decent clothes and accessories at good prices and optimized for that. The management seems good too. The problem here is that it's selling at 92x P/E. It's selling at around 3500. But it will make sense at 500. That's a lot of value to fall.
+
+### Tribhovandas Bhimji Zaveri
+
+Avoid.
+
+Needs price fall to around 250 before considering. That's almost half.
+
+### Veranda Learning Solutions
+
+Avoid.
+
+No moat found.
+
+### VIP Industries
+
+Avoid.
+
+Bag sellers. Based on last profit 2 years ago their PE is 64. Don't believe they can turn around.
+
+### Virtual Galaxy Infotech Ltd
+
+Wait for turnaround.
+
+It has been continuously falling down since 5 years. Based on the bear case with margin of safety, AI is telling me it's price should be around 50. The business is not in decline, in fact, it's improving. They are closing new deals and are doing capex on BOT pipeline. Now I don't know how good or bad management is, but I don't think they're going to do significant capex just on the whim. They must have seen some good signals on BOT. BOT means Build, Operate and Transfer. Basically, they're purchasing resources so that they can handle the complete IT for SME banks in exchange for monthly annuity. One good thing about this company is that it won tenders on banks in Africa and India despite bidding higher, which means it has some pricing power and the customers value something more than just the lowest bidder. Their main product is some E-banker software (maybe some infrastructure too) which respects RBI regulations. Clients picked them despite then charging like 10cr+ more. This is a good sign. Plus, they also have international presence. This company also integrates tightly into client's business which has the switching cost moat. 
+
+### Vishal Mega Mart Ltd
+
+Avoid.
+
+Can't justify 50x multiple. Business is fine. Re-look around 40.
+
+### Wanbury
+
+Wait for price fall.
+
+They've loaded up a lot of debt. The revenue growth is not that high. Most of their business (88%) is about producing generic medicines. There are many companies that do that. Now if they expand, they'll need even more debt. The core business revenue and cash aren't increasing much compared to debt, and I don't know if they're going to increase much either. It's showing PE of 11.6 @ 186. But the stock went down 22% in 1 year. The PE should be around 5 or something since debt is eating up all the free cash. I'd think about it at around 130.
+
+### Starch makers
+
+Gujarat Ambuja Exports Limited
+Sanstar Limited
+Sukhjit Starch & Chemicals Limited
+Regaal Resources Limited
+Gulshan Polyols Limited
+
+The PAT of all these companies have remained flat through 5 years.
